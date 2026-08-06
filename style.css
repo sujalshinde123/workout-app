@@ -133,3 +133,21 @@ h2 {
     color: #e94560;
     margin-top: 10px;
 }
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .muscle-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .muscle-buttons button {
+        width: 80%;
+    }
+
+    #timer-display {
+        font-size: 36px;
+    }
+}
