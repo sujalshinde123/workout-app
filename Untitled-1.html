@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Workout App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>💪 Workout App</h1>
+        <p>Select a muscle group to begin</p>
+
+        <div class="muscle-buttons">
+            <button onclick="showWorkout('chest')">Chest</button>
+            <button onclick="showWorkout('back')">Back</button>
+            <button onclick="showWorkout('legs')">Legs</button>
+            <button onclick="showWorkout('arms')">Arms</button>
+        </div>
+
+        <div id="workout-section" class="hidden">
+            <h2 id="workout-title"></h2>
+            <div class="progress-container">
+    <div id="progress-bar"></div>
+     <div id="timer-section">
+    <button onclick="startTimer()">⏱ Start 30s Timer</button>
+    <p id="timer-display">30</p>
+</div>
+</div>
+<p id="progress-text">0 / 0 completed</p>
+            <ul id="exercise-list"></ul>
+            <p id="complete-msg" class="hidden">🎉 Workout Complete!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
